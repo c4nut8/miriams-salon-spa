@@ -44,7 +44,7 @@ for cid,c in cl.items():
         cel='9'+''.join(random.choice('0123456789') for _ in range(8))
         if cel not in usados: usados.add(cel); break
     clientes.append({'id':cid,'nombre':random.choice(NF if sexo=='Femenino' else NM),'apellidos':random.choice(AP)+' '+random.choice(AP),'celular':cel,
-      'sexo':sexo,'grupo_edad':g,'nacimiento':nac,'distrito':random.choices(['San Vicente de Cañete','Imperial','Nuevo Imperial','San Luis','Cerro Azul','Quilmaná'],[55,20,8,8,4,5])[0],
+      'sexo':sexo,'grupo_edad':g,'nacimiento':nac,'distrito':random.choices(['Pisco','San Andrés','San Clemente','Túpac Amaru Inca','Independencia','Paracas'],[55,20,8,8,4,5])[0],
       'acepta_whatsapp':random.random()<.9,'creado':str(c['primera'])})
 citas=[]
 for cid,g in df.groupby('ID cita',sort=False):

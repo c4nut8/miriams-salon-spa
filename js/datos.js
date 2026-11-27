@@ -53,7 +53,10 @@ window.Datos = (() => {
 
   // ---------- Panel ----------
   async function iniciarSesion(usuario, clave) {
-    if (nube) { ok(await (await db()).auth.signInWithPassword({ email: usuario, password: clave })); return true; }
+    if (nube) {
+      const email = usuario.includes('@') ? usuario.trim() : `${usuario.trim().toLowerCase()}@${C.DOMINIO_USUARIO}`;
+      ok(await (await db()).auth.signInWithPassword({ email, password: clave })); return true;
+    }
     if (clave !== C.CLAVE_DEMO) return false;
     try { sessionStorage.setItem('miriams_sesion', '1'); } catch { /* sin almacenamiento */ }
     return true;
@@ -116,8 +119,10 @@ window.Datos = (() => {
   // Publica el nivel (segmento K-Means) de cada cliente para que la página pública muestre su promoción
   async function publicarNiveles(perfiles) {
     if (nube) {
-      const cambios = perfiles.filter(p => p.nivel !== p.segmento).map(p => ({ id: p.id, nivel: p.segmento }));
-      for (let i = 0; i < cambios.length; i += 200) ok(await (await db()).from('clientes').upsert(cambios.slice(i, i + 200)));
+      const porNivel = {};
+      perfiles.filter(p => p.nivel !== p.segmento).forEach(p => { (porNivel[p.segmento] = porNivel[p.segmento] || []).push(p.id); p.nivel = p.segmento; });
+      for (const [nivel, ids] of Object.entries(porNivel))
+        for (let i = 0; i < ids.length; i += 200) ok(await (await db()).from('clientes').update({ nivel }).in('id', ids.slice(i, i + 200)));
       return;
     }
     const mapa = {}; perfiles.forEach(p => { mapa[p.celular] = { nombre: p.nombre, nivel: p.segmento, nacimiento: p.nacimiento }; });

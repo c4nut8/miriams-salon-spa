@@ -31,14 +31,17 @@ function recalcular() {
   S.perfiles = Modelos.perfilar(S.clientes, S.citas, HOY);
   S.mapa = new Map(S.perfiles.map(p => [p.id, p]));
   clearTimeout(recalcular.t);
-  recalcular.t = setTimeout(() => Datos.publicarNiveles(S.perfiles).catch(console.error), 400);
+  recalcular.t = setTimeout(() => {
+    const porId = new Map(S.clientes.map(c => [c.id, c]));
+    Datos.publicarNiveles(S.perfiles).then(() => S.perfiles.forEach(x => { const c = porId.get(x.id); if (c) c.nivel = x.segmento; })).catch(console.error);
+  }, 400);
   const pend = S.solicitudes.filter(s => s.estado === 'Pendiente').length;
   $('cntSol').hidden = !pend; $('cntSol').textContent = pend;
 }
 
 // ================= Acceso =================
 async function iniciar() {
-  if (Datos.modo === 'nube') { $('lblUsuario').hidden = false; $('aPista').textContent = 'Ingresa con el correo y la contraseña creados en Supabase.'; }
+  if (Datos.modo === 'nube') { $('lblUsuario').hidden = false; $('aPista').textContent = 'Ingresa con tu usuario y contraseña.'; }
   else $('aPista').textContent = `Modo demostración. Contraseña: ${C.CLAVE_DEMO}`;
   if (await Datos.sesionActiva()) return arrancar();
   $('acceso').hidden = false;

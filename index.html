@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miriam's Salon & Spa</title>
+<meta name="description" content="Podología, faciales, tratamientos capilares, manicura, spa, maquillaje y peinados en San Vicente de Cañete. Reserva por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Marcellus&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#inicio" aria-label="Miriam's Salon & Spa, inicio"><span class="logo-script">Miriam's</span><span class="logo-sub">Salon &amp; Spa</span></a>
+  <nav class="links scroll" aria-label="Secciones">
+    <a href="#promociones">Promociones</a><a href="#servicios">Servicios</a><a href="#club">Club Miriam's</a><a href="#registro">Registro</a><a href="#reservar">Reservar</a>
+  </nav>
+  <a class="btn btn-oro nav-wa" id="navWa" href="#">WhatsApp</a>
+</header>
+
+<main>
+<section class="hero band" id="inicio">
+  <div class="hero-txt">
+    <p class="kicker">Podología · Estética · Spa en San Vicente de Cañete</p>
+    <h1>Cuidado integral, de los pies al cabello</h1>
+    <p class="lead">Atención personalizada con seguimiento de cada tratamiento. Te recordamos tu próxima sesión y te ofrecemos la promoción que corresponde a tu nivel en el Club Miriam's.</p>
+    <div class="acciones">
+      <a class="btn btn-fucsia" href="#reservar">Reservar cita</a>
+      <a class="btn btn-linea" href="#registro">Registrarme y obtener 10 %</a>
+    </div>
+    <p class="aviso-fiesta" id="avisoFiesta"></p>
+  </div>
+  <div class="hero-fig" aria-hidden="true">
+    <svg viewBox="0 0 420 460" role="img">
+      <defs>
+        <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3edf3"/><stop offset=".5" stop-color="#9db6c7"/><stop offset="1" stop-color="#7d9bb0"/></linearGradient>
+        <linearGradient id="espejo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf4fb"/><stop offset=".55" stop-color="#f7e0f4"/><stop offset="1" stop-color="#dfd3eb"/></linearGradient>
+        <linearGradient id="petalo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5cde2"/><stop offset="1" stop-color="#d2618c"/></linearGradient>
+        <linearGradient id="petalo2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1ebf7"/><stop offset="1" stop-color="#cbbce0"/></linearGradient>
+        <linearGradient id="frasco" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c4517d"/><stop offset=".45" stop-color="#e07ea4"/><stop offset="1" stop-color="#d2618c"/></linearGradient>
+        <radialGradient id="brillo" cx=".35" cy=".25" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      </defs>
+      <ellipse cx="210" cy="432" rx="190" ry="18" fill="#cbbce0" opacity=".45"/>
+      <path d="M70 420V170a140 140 0 0 1 280 0v250z" fill="url(#oro)"/>
+      <path d="M86 420V172a124 124 0 0 1 248 0v248z" fill="url(#espejo)"/>
+      <path d="M86 420V172a124 124 0 0 1 248 0v248z" fill="url(#brillo)"/>
+      <path d="M118 140c24-52 80-74 128-58" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".55"/>
+      <g fill="url(#oro)"><circle cx="210" cy="24" r="10"/><path d="M180 34q30-22 60 0q-30 10-60 0z"/></g>
+      <rect x="40" y="404" width="340" height="22" rx="6" fill="url(#oro)"/>
+      <!-- piedras de spa -->
+      <ellipse cx="118" cy="398" rx="44" ry="12" fill="#a99bc4"/><ellipse cx="114" cy="393" rx="44" ry="11" fill="#bfb2d6"/>
+      <ellipse cx="120" cy="376" rx="34" ry="11" fill="#b3a5cd"/><ellipse cx="117" cy="371" rx="34" ry="10" fill="#cdc2e1"/>
+      <ellipse cx="122" cy="356" rx="24" ry="9" fill="#bfb2d6"/><ellipse cx="120" cy="352" rx="24" ry="8" fill="#dfd3eb"/>
+      <!-- flor de loto -->
+      <g transform="translate(210 330)">
+        <path d="M0 40C-70 34-96 4-100-14c34 0 70 14 100 54z" fill="url(#petalo2)"/>
+        <path d="M0 40C70 34 96 4 100-14C66-14 30 0 0 40z" fill="url(#petalo2)"/>
+        <path d="M0 42C-46 20-58-24-46-60c24 14 44 50 46 102z" fill="url(#petalo)"/>
+        <path d="M0 42C46 20 58-24 46-60C22-46 2-10 0 42z" fill="url(#petalo)"/>
+        <path d="M0 44C-24 14-24-44 0-84C24-44 24 14 0 44z" fill="url(#petalo)"/>
+        <path d="M0 44C-10 10-10-40 0-70" stroke="#fff" stroke-width="3" opacity=".45" fill="none"/>
+        <ellipse cx="0" cy="46" rx="70" ry="9" fill="#9db6c7" opacity=".5"/>
+      </g>
+      <!-- esmalte -->
+      <g transform="translate(300 312)">
+        <rect x="-10" y="-58" width="20" height="40" rx="4" fill="url(#oro)"/>
+        <rect x="-26" y="-20" width="52" height="96" rx="16" fill="url(#frasco)"/>
+        <rect x="-16" y="-10" width="8" height="70" rx="4" fill="#fff" opacity=".35"/>
+      </g>
+      <g fill="#9db6c7"><path d="M352 96l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M58 128l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M372 250l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="band promos" id="promociones">
+  <div class="cab"><h2>Promociones de temporada</h2><p>Se activan automáticamente según la fecha. No se acumulan entre sí: siempre se aplica la de mayor descuento.</p></div>
+  <div class="tarjetas" id="listaPromos"></div>
+</section>
+
+<section class="band" id="servicios">
+  <div class="cab"><h2>Servicios y precios</h2><p>Precios de referencia en soles. Elige un servicio para reservarlo.</p></div>
+  <div class="chips scroll" id="chipsCat" role="tablist" aria-label="Categorías"></div>
+  <p class="desc-cat" id="descCat"></p>
+  <ul class="servicios" id="listaServicios"></ul>
+</section>
+
+<section class="band club" id="club">
+  <div class="cab"><h2>Club Miriam's</h2><p>Tu nivel lo asigna nuestro sistema de inteligencia artificial según tus visitas, tu gasto, el tiempo desde tu última cita y los servicios que usas. Cada nivel tiene su propio beneficio.</p></div>
+  <div class="niveles" id="listaNiveles"></div>
+  <p class="nota">Además, en tu mes de cumpleaños tienes 20 % en un servicio. Los descuentos no son acumulables; se aplica el mayor. El beneficio VIP de cortesía sí se suma a las promociones de temporada.</p>
+</section>
+
+<section class="band formularios">
+  <form class="form" id="formRegistro" novalidate>
+    <h2 id="registro">Regístrate</h2>
+    <p class="sub">Recibe 10 % en tu primera cita y recordatorios de tus tratamientos.</p>
+    <div class="fila2">
+      <label>Nombre<input id="rNombre" name="nombre" required autocomplete="given-name"></label>
+      <label>Apellidos<input id="rApellidos" name="apellidos" autocomplete="family-name"></label>
+    </div>
+    <div class="fila2">
+      <label>Celular<input id="rCelular" name="celular" inputmode="numeric" maxlength="11" placeholder="9XX XXX XXX" required autocomplete="tel"></label>
+      <label>Fecha de nacimiento<input id="rNacimiento" name="nacimiento" type="date"></label>
+    </div>
+    <div class="fila2">
+      <label>Sexo<select id="rSexo" name="sexo"><option value="">Elegir</option><option>Femenino</option><option>Masculino</option><option>Prefiero no decir</option></select></label>
+      <label>Distrito<select id="rDistrito" name="distrito"><option value="">Elegir</option><option>San Vicente de Cañete</option><option>Imperial</option><option>Nuevo Imperial</option><option>San Luis</option><option>Cerro Azul</option><option>Quilmaná</option><option>Mala</option><option>Otro</option></select></label>
+    </div>
+    <fieldset><legend>Servicios que te interesan</legend><div class="checks" id="rIntereses"></div></fieldset>
+    <label>¿Cómo nos conociste?<select id="rOrigen" name="origen"><option value="">Elegir</option><option>Recomendación</option><option>Facebook o Instagram</option><option>TikTok</option><option>Pasé por el local</option><option>Otro</option></select></label>
+    <label class="check"><input type="checkbox" id="rDatos" required> Acepto que Miriam's Salon & Spa guarde mis datos para atenderme, según la Ley N.° 29733.</label>
+    <label class="check"><input type="checkbox" id="rWhats" checked> Quiero recibir recordatorios y promociones por WhatsApp.</label>
+    <p class="error" id="rError" role="alert"></p>
+    <button class="btn btn-fucsia" type="submit">Registrarme</button>
+    <div class="resultado" id="rResultado" hidden></div>
+  </form>
+
+  <form class="form" id="formReserva" novalidate>
+    <h2 id="reservar">Reserva tu cita</h2>
+    <p class="sub">Te confirmamos por WhatsApp. Atendemos de lunes a sábado.</p>
+    <div class="fila2">
+      <label>Celular<input id="vCelular" inputmode="numeric" maxlength="11" placeholder="9XX XXX XXX" required></label>
+      <label>Nombre<input id="vNombre" required></label>
+    </div>
+    <label>Servicio<select id="vServicio" required></select></label>
+    <div class="fila2">
+      <label>Fecha<input id="vFecha" type="date" required></label>
+      <label>Hora<select id="vHora" required></select></label>
+    </div>
+    <label>Comentario (opcional)<textarea id="vNota" rows="2" placeholder="Por ejemplo: es para mi mamá, prefiero la tarde"></textarea></label>
+    <div class="promo-cliente" id="vPromo" aria-live="polite"></div>
+    <p class="error" id="vError" role="alert"></p>
+    <button class="btn btn-fucsia" type="submit">Enviar solicitud</button>
+    <div class="resultado" id="vResultado" hidden></div>
+  </form>
+</section>
+</main>
+
+<footer class="pie band">
+  <div><span class="logo-script">Miriam's</span><span class="logo-sub">Salon &amp; Spa</span></div>
+  <div><strong>Horario</strong><br><span id="pHorario"></span></div>
+  <div><strong>Ubicación</strong><br><span id="pCiudad"></span></div>
+  <div><strong>WhatsApp</strong><br><a id="pWa" href="#"></a></div>
+  <p class="modo" id="modoDatos"></p>
+  <p class="modo"><a href="panel.html">Acceso del personal</a></p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/catalogo.js"></script>
+<script src="js/promociones.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/pagina.js"></script>
+</body>
+</html>

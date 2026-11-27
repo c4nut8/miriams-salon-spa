@@ -4,7 +4,7 @@ window.CONFIG = {
   NEGOCIO: "Miriam's Salon & Spa",
   WHATSAPP: '51955596884',
   WHATSAPP_VISIBLE: '955 596 884',
-  CIUDAD: 'San Vicente de Cañete',
+  CIUDAD: 'Pisco centro · atendemos Pisco y San Andrés',
   HORARIO: 'Lunes a sábado, de 10:00 a 21:30',
   // Clave del panel solo para el modo de demostración (sin Supabase). Con Supabase se entra con correo y contraseña.
   CLAVE_DEMO: 'miriam2026',

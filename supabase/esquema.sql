@@ -2,6 +2,7 @@
 -- Ejecutar completo en Supabase → SQL Editor → Run.
 
 create sequence if not exists clientes_web_seq;
+grant usage on sequence clientes_web_seq to anon, authenticated;
 
 create table if not exists clientes (
   id          text primary key default ('W' || lpad(nextval('clientes_web_seq')::text, 4, '0')),
